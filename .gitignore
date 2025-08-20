@@ -1,0 +1,9 @@
+# Environment variables
+.env
+
+node_modules/
+
+# Build cache
+.cache/
+dist/
+build/
